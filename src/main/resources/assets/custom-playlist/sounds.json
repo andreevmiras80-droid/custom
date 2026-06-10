@@ -1,0 +1,90 @@
+{
+ "decisive_battle": {
+   "sounds" : [
+     {
+       "name": "custom-playlist:decisive_battle",
+       "stream": true
+     }
+   ]
+ },
+  "void_swordfight": {
+    "sounds": [
+      {
+        "name": "custom-playlist:void_swordfight",
+        "stream": true
+      }
+    ]
+  },
+
+  "battle_broken_sky": {
+    "sounds": [
+      {
+        "name": "custom-playlist:battle_broken_sky",
+        "stream": true
+      }
+    ]
+  },
+  "chaos_construct": {
+    "sounds": [
+      {
+        "name": "custom-playlist:chaos_construct",
+        "stream": true
+      }
+    ]
+  },
+  "playing_with_fire": {
+    "sounds": [
+      {
+        "name": "custom-playlist:playing_with_fire",
+        "stream": true
+      }
+    ]
+  },
+  "above_the_law": {
+    "sounds": [
+      {
+        "name": "custom-playlist:above_the_law",
+        "stream": true
+      }
+    ]
+  },
+  "mechanical_god": {
+    "sounds": [
+      {
+        "name": "custom-playlist:mechanical_god",
+        "stream": true
+      }
+    ]
+  },
+  "playful_massacre": {
+    "sounds": [
+      {
+        "name": "custom-playlist:playful_massacre",
+        "stream": true
+      }
+    ]
+  },
+  "the_great_massacre": {
+    "sounds": [
+      {
+        "name": "custom-playlist:the_great_massacre",
+        "stream": true
+      }
+    ]
+  },
+  "tiny_sand_rat": {
+    "sounds": [
+      {
+        "name": "custom-playlist:tiny_sand_rat",
+        "stream": true
+      }
+    ]
+  }
+}
+
+
+
+
+
+
+

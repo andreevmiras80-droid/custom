@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "playlist.client.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"client": [
+		"ExampleClientMixin",
+		"CombatMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
